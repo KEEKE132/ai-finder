@@ -17,6 +17,28 @@
 **실행 환경**　Windows x64 · Microsoft Edge WebView2 Runtime · .NET Framework  
 Python은 배포 파일에 포함되어 있습니다.
 
+## 앱 화면
+
+가상 업무 문서로 촬영한 화면입니다.
+
+### 내용으로 검색
+
+기억나는 업무와 문서 종류를 함께 입력하면 조건에 맞는 파일을 찾고, 결과를 열어 본문을 확인할 수 있습니다.
+
+![자연어 검색 결과와 선택한 문서의 본문](assets/screenshots/content-search.webp)
+
+### 업무별 분류
+
+연결한 자료를 업무별로 모아보고, 새로 추가한 문서의 분류와 본문을 확인할 수 있습니다.
+
+![왼쪽의 업무별 분류와 새로 추가한 회의 메모](assets/screenshots/work-categories.webp)
+
+### 즐겨찾기
+
+자주 쓰는 파일에 별표를 붙여 따로 모아볼 수 있습니다.
+
+![즐겨찾기 목록에 저장한 문서와 그 본문](assets/screenshots/favorites.webp)
+
 ## 처음 시작하기
 
 1. 앱을 열고 초기 설정에서 문서 분석 AI와 검색 판정 AI를 각각 연결합니다.
