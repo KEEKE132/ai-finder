@@ -17,27 +17,19 @@
 **실행 환경**　Windows x64 · Microsoft Edge WebView2 Runtime · .NET Framework  
 Python은 배포 파일에 포함되어 있습니다.
 
+## 주요 기능
+
+![기간과 내용으로 문서를 검색하고, 연결한 자료를 업무별로 분류하고, 자주 쓰는 파일을 즐겨찾기에 저장하는 예시](assets/features.webp)
+
 ## 앱 화면
 
-가상 업무 문서로 촬영한 화면입니다.
+가상 업무 문서로 촬영했습니다. 미리보기를 누르면 전체 화면이 열립니다.
 
-### 내용으로 검색
-
-기억나는 업무와 문서 종류를 함께 입력하면 조건에 맞는 파일을 찾고, 결과를 열어 본문을 확인할 수 있습니다.
-
-![자연어 검색 결과와 선택한 문서의 본문](assets/screenshots/content-search.webp)
-
-### 업무별 분류
-
-연결한 자료를 업무별로 모아보고, 새로 추가한 문서의 분류와 본문을 확인할 수 있습니다.
-
-![왼쪽의 업무별 분류와 새로 추가한 회의 메모](assets/screenshots/work-categories.webp)
-
-### 즐겨찾기
-
-자주 쓰는 파일에 별표를 붙여 따로 모아볼 수 있습니다.
-
-![즐겨찾기 목록에 저장한 문서와 그 본문](assets/screenshots/favorites.webp)
+<p>
+  <a href="assets/screenshots/content-search.webp"><img src="assets/screenshots/content-search.webp" width="224" alt="내용 검색 화면 크게 보기" /></a>
+  <a href="assets/screenshots/work-categories.webp"><img src="assets/screenshots/work-categories.webp" width="224" alt="업무별 분류 화면 크게 보기" /></a>
+  <a href="assets/screenshots/favorites.webp"><img src="assets/screenshots/favorites.webp" width="224" alt="즐겨찾기 화면 크게 보기" /></a>
+</p>
 
 ## 처음 시작하기
 
